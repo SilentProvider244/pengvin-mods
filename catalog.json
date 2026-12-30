@@ -198,20 +198,20 @@
       "id": "radio-memory",
       "added": "2026-12-27T01:57:56Z",
       "name": "Radio Memory",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "author": "SilentProvider244",
-      "updated": "2026-12-27T05:11:58Z",
+      "updated": "2026-12-30T21:55:00Z",
       "category": "Audio",
       "summary": "Radio off stays off: the next car keeps the radio the way you left it.",
       "description": "Every car has its own radio, so turning it off in one does nothing for the next. This mod remembers whether you had it on or off and sets the next car you drive the same way, also one a trainer spawned. Changing it while driving always counts, and your choice is kept between sessions.",
       "library": "libradio_memory.so",
-      "source": "https://github.com/SilentProvider244/radio-memory/tree/e4c8fb37871b2edeeb35bf3e7b464bf6f1ec2128",
+      "source": "https://github.com/SilentProvider244/radio-memory/tree/f3f6fe46c6a173799074c4ed7c4420a55cbe7493",
       "prebuilt": {
         "repo": "SilentProvider244/radio-memory",
-        "tag": "v0.1.1",
-        "asset": "RadioMemory-0.1.1.zip",
-        "sha256": "2bced4cce5178304392831caec0d50ade334d8c566d50998b7fb88f9b851d652",
-        "size": 213138
+        "tag": "v0.1.2",
+        "asset": "RadioMemory-0.1.2.zip",
+        "sha256": "8b6f311348d9b8e7f117683f6aa0fc0cb6f3df396b0ee9543b3df673dccd369c",
+        "size": 213149
       },
       "requires": [
         "vise"
