@@ -20,6 +20,7 @@ Already have one of these mods, unpacked by hand or from PengVIn's own list? Rem
 | Mod | What it is | Original |
 |---|---|---|
 | [Iron Man v2](https://github.com/SilentProvider244/iron-man-pengvin) | The Mark 85 suit with flight, repulsors, laser, rockets and helmet display | Port of [VIronMan](https://github.com/ApolloVulpez/VIronMan) by **ApolloVulpez** |
+| [Quicksilver](https://github.com/SilentProvider244/quicksilver-pengvin) | The world slows down, you keep moving | Port of [QuicksilverVI](https://github.com/ApolloVulpez/QuicksilverVI) by **ApolloVulpez** |
 | [SuperGTA](https://github.com/SilentProvider244/supergta-pengvin) | Fly, heat vision, super speed, throw people and cars | Port of [SuperGTA](https://github.com/iDannyMZ/SuperGTA) by **DannyMZ** |
 | [Perpetuity](https://github.com/SilentProvider244/perpetuity-pengvin) | Gang campaign | Port of Perpetuity by **wShimp** |
 | [Hulk Mode](https://github.com/SilentProvider244/hulk-mode-pengvin) | Turn into the Hulk | Port of Riptide's Hulk Mode by **Dev-gu**, with parts of Kerosene by **ACDevkit** |
