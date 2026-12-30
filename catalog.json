@@ -1,0 +1,251 @@
+{
+  "schema_version": 1,
+  "branch": "main",
+  "mods": [
+    {
+      "id": "vironman",
+      "added": "2026-12-30T00:48:02Z",
+      "name": "Iron Man v2 (VIronMan port)",
+      "version": "2.0.0-pengvin.3",
+      "author": "ApolloVulpez; PengVIn port by SilentProvider244",
+      "updated": "2026-12-30T00:59:44Z",
+      "category": "Gameplay",
+      "summary": "Port of ApolloVulpez' VIronMan: the Mark 85 suit with flight, repulsors, laser, rockets and helmet display.",
+      "description": "VIronMan 0.3.0 by ApolloVulpez, ported to PengVIn. The suit forms out of the arc reactor, flies up to supersonic speed and has repulsors, a chest repulsor, darts, rockets and a cutting laser, with a working helmet display. Original mod: https://github.com/ApolloVulpez/VIronMan. The police react to the suit by default; a switch in the mod's settings turns that off. English and German.",
+      "library": "libvironman.so",
+      "prebuilt": {
+        "repo": "SilentProvider244/iron-man-pengvin",
+        "tag": "v2.0.0-pengvin.3",
+        "asset": "iron-man-v2.0.0-pengvin.3.zip",
+        "sha256": "1779a2af4dbdfc3159ec128320daaf80b65ad9dc351c9118ef593c44c4fa24eb",
+        "size": 19745355
+      },
+      "requires": [
+        "vise"
+      ],
+      "abi": "1.9",
+      "hotkeys": "Pick the arc reactor in the weapon wheel, then N or RB + D-pad down: suit on/off; F8 or LB + RB: flight; F7: helmet display",
+      "notes": "If you have v1 (folder iron-man), switch it off: only one Iron Man at a time. Keys can be changed in the mod's settings. Please report problems with the port to the port, not to the author of the mod.",
+      "upstream": "https://github.com/ApolloVulpez/VIronMan",
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 48 48\"><rect width=\"48\" height=\"48\" fill=\"#14202e\"/><circle cx=\"24\" cy=\"24\" r=\"16\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"4\"/><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"none\" stroke=\"#8fe3ff\" stroke-width=\"2.5\" stroke-dasharray=\"5 2.8\"/><circle cx=\"24\" cy=\"24\" r=\"5.5\" fill=\"#d8f7ff\"/></svg>"
+    },
+    {
+      "id": "supergta",
+      "added": "2026-12-30T00:48:07Z",
+      "name": "SuperGTA (port)",
+      "version": "1.3.1-pengvin.2",
+      "author": "DannyMZ; PengVIn port by SilentProvider244",
+      "updated": "2026-12-30T00:58:47Z",
+      "category": "Gameplay",
+      "summary": "Port of DannyMZ's SuperGTA: fly, heat vision, super speed, throw people and cars.",
+      "description": "SuperGTA 1.3.1 by DannyMZ, ported to PengVIn. Fly, launch into the sky, break the sound barrier, use heat vision, run at super speed, hold on to helicopters and planes, punch, swing and throw people and cars. Original mod: https://github.com/iDannyMZ/SuperGTA. The police react to the powers by default; a switch in the mod's settings turns that off. The port's settings are in English and German.",
+      "library": "libsupergta.so",
+      "prebuilt": {
+        "repo": "SilentProvider244/supergta-pengvin",
+        "tag": "v1.3.1-pengvin.2",
+        "asset": "supergta-v1.3.1-pengvin.2.zip",
+        "sha256": "f8e2bd748949f25641d51ff3d2da44af2d348f1d6d47e613ce8bd058e7a5537b",
+        "size": 13530575
+      },
+      "requires": [
+        "vise"
+      ],
+      "abi": "1.9",
+      "hotkeys": "P: powers on/off; F6 or RB + D-pad up: menu; Space twice or RB + LB: take off and land",
+      "notes": "Needs VISE 1.2.1 or newer. The first start after installing or updating, the mod sets itself up and asks you to restart the game once. After removing it or switching it off, also delete mods/.pengvin/data/vise/packages/superman, otherwise VISE still runs its script. Please report problems with the port to the port, not to the author of the mod.",
+      "upstream": "https://github.com/iDannyMZ/SuperGTA",
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 48 48\"><rect width=\"48\" height=\"48\" fill=\"#12233f\"/><path d=\"M4 38 20 25M8 43 24 30M3 30 15 21\" stroke=\"#f2c230\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M17 31c-1 5-5 9-10 11 2-6 3-11 8-15z\" fill=\"#d6322e\"/><path d=\"M15 29 30 15l4 4-14 15z\" fill=\"#3f7fe0\"/><circle cx=\"35\" cy=\"14.5\" r=\"4.2\" fill=\"#f0c7a0\"/><path d=\"M31 21l10-1\" stroke=\"#3f7fe0\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><circle cx=\"42.5\" cy=\"19.8\" r=\"2.3\" fill=\"#f0c7a0\"/></svg>"
+    }
+  ],
+  "linked": [
+    {
+      "id": "perpetuity",
+      "added": "2026-12-24T01:01:42Z",
+      "name": "Perpetuity",
+      "version": "0.5.16",
+      "author": "wShimp (PengVIn port by SilentProvider244)",
+      "updated": "2026-12-28T15:28:16Z",
+      "category": "Gameplay",
+      "summary": "A running gang war: rivals remember you, 38 bases change hands, 50 contracts.",
+      "description": "Survivors remember you and rise through the ranks, rivals raid your bases, and John Dog has contracts for you. Take over bases, recruit a crew and defend what you hold. The campaign follows your save, and Options > Gameplay switches wars, raids and encounters off one by one or leaves only the contracts. The mod settings set how often gang wars and street encounters come, and can show a raid timer.",
+      "library": "libperpetuity.so",
+      "source": "https://github.com/SilentProvider244/perpetuity-pengvin/tree/08e0513fc8ed11007e8fb20231deb2c77a6ab725",
+      "cxx": true,
+      "prebuilt": {
+        "repo": "SilentProvider244/perpetuity-pengvin",
+        "tag": "v0.5.16-12",
+        "asset": "Perpetuity-0.5.16-pengvin.12.zip",
+        "sha256": "2edba26e8f692a120fc80098cad2715f589635dfbf764def5e1c90b75d4a870a",
+        "size": 1486890
+      },
+      "requires": [
+        "vise"
+      ],
+      "hotkeys": "F1 or hold R3 + D-Pad Down opens the menu (key can be changed under Options)",
+      "notes": "Alpha: back up your saves. R3 + D-Pad Down is also used by Leonida Map Tracker (its menu) and The Contractor (prone). Each save file the campaign has followed to keeps its own copy, so a long campaign or several save files can need more than VISE's 64 KiB of script storage: if VISE's settings file (.pengvin/data/vise/vise.ini in the mods folder) has no max_storage_bytes yet, the mod adds max_storage_bytes = 1048576 under [luau] at its first start and changes nothing else there. It counts from the next start on; a value you set yourself stays. Report problems with this port to its own repository, not to wShimp. Only building from source needs a C++ compiler (g++ with C++20). F1 is also the title's \"Interact with feed message\" key.",
+      "upstream": "https://github.com/wShimp/Perpetuity",
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 48 48\">\n  <defs><linearGradient id=\"g\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#4a1a2c\"/><stop offset=\"1\" stop-color=\"#170810\"/></linearGradient></defs>\n  <rect width=\"48\" height=\"48\" fill=\"url(#g)\"/>\n  <path d=\"M7.7 31 A18 18 0 1 1 40.3 31 Z\" fill=\"#e04e25\"/>\n  <path d=\"M9 33.5 H39 L37 36.5 H11 Z\" fill=\"#f07a2c\"/>\n  <path d=\"M13.5 39 H34.5 L31 41.3 H17 Z\" fill=\"#ffb74a\"/>\n  <g fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n    <path d=\"M19.5 38 L22.5 13.5 M15.5 16.5 C20 10.5 34 9.5 34 17.5 C34 24.5 27 27 21.5 26.5\" stroke=\"#170810\" stroke-width=\"9\"/>\n    <path d=\"M19.5 38 L22.5 13.5 M15.5 16.5 C20 10.5 34 9.5 34 17.5 C34 24.5 27 27 21.5 26.5\" stroke=\"#fff6e4\" stroke-width=\"5\"/>\n  </g>\n</svg>"
+    },
+    {
+      "id": "cage-nights",
+      "added": "2026-12-25T21:18:21Z",
+      "name": "Cage Nights",
+      "version": "1.0.6",
+      "author": "SilentProvider244",
+      "updated": "2026-12-25T23:07:41Z",
+      "category": "Gameplay",
+      "summary": "Illegal cage fights after dark: six cages, 22 voiced fighters, bets, survival and a belt.",
+      "description": "Six cages are marked on the map, and fights run from 22:00 to 6:00. Talk to Crane, walk in through the gate and box three rounds with the title's own fists, with a referee, knockdowns and the count. Climb five rungs to a belt, try Survival or Survival Hardcore, or bet on two strangers. No weapons and no police around the cage.",
+      "library": "libcage_nights.so",
+      "source": "https://github.com/SilentProvider244/cage-nights/tree/0a1c09b5bc45d226c0efbe88f40e408427166a88",
+      "prebuilt": {
+        "repo": "SilentProvider244/cage-nights",
+        "tag": "v1.0.6",
+        "asset": "CageNights-1.0.6.zip",
+        "sha256": "4307b90577650c165e156378d28ee054495be0767adada375eab1ebbea174461",
+        "size": 32565587
+      },
+      "requires": [
+        "vise"
+      ],
+      "abi": "1.6",
+      "hotkeys": "E / Q or D-Pad Right / Left at Crane; arrows or W / S, Enter or E, Backspace or Esc, or D-Pad, A / Cross and B / Circle in the menu",
+      "notes": "Only for title build 1.0.2.1, single player. Building from source gives subtitles without voices; the prebuilt has both. Keys are taken only next to Crane, in the menu and on the floor of the cage. There, E, Q and D-Pad Left / Right overlap Ofhorse, ViceNet, Brake Check, VI Emotes, Karma Control, Bank Heist, The Contractor, Real Florida Overhaul, Select Fire (D-Pad Right on foot) and Leonida Outfitters (E at world outfit spots), and D-Pad Up in the menu overlaps FruitBridge. The D-Pad is ignored while LB, RB, L3 or R3 is held, so the menu chords of other mods stay free. Bouts are kept off your criminal profile, but not while Karma Control is on: it holds the same function (RVA 0x2848910) for itself, so bouts then count. Does not read saves of 0.6.3 and older. Up to 0.6.3 it started out from Fight Club VI by eyedeuh, see CREDITS.md.",
+      "upstream": "https://github.com/SilentProvider244/cage-nights",
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\"><rect width=\"512\" height=\"512\" rx=\"84\" fill=\"#111315\"/><polygon points=\"445,307 395,395 307,445 205,445 117,395 67,307 67,205 117,117 205,67 307,67 395,117 445,205\" fill=\"#23292b\" stroke=\"#ebe6df\" stroke-width=\"14\"/><g fill=\"#ebe6df\"><circle cx=\"445\" cy=\"307\" r=\"13\"/><circle cx=\"395\" cy=\"395\" r=\"13\"/><circle cx=\"307\" cy=\"445\" r=\"13\"/><circle cx=\"205\" cy=\"445\" r=\"13\"/><circle cx=\"117\" cy=\"395\" r=\"13\"/><circle cx=\"67\" cy=\"307\" r=\"13\"/><circle cx=\"67\" cy=\"205\" r=\"13\"/><circle cx=\"117\" cy=\"117\" r=\"13\"/><circle cx=\"205\" cy=\"67\" r=\"13\"/><circle cx=\"307\" cy=\"67\" r=\"13\"/><circle cx=\"395\" cy=\"117\" r=\"13\"/><circle cx=\"445\" cy=\"205\" r=\"13\"/></g><g fill=\"#3addd0\"><rect x=\"140\" y=\"194\" width=\"100\" height=\"112\" rx=\"42\"/><rect x=\"154\" y=\"314\" width=\"72\" height=\"30\" rx=\"8\"/></g><g fill=\"#ffcc33\"><rect x=\"272\" y=\"194\" width=\"100\" height=\"112\" rx=\"42\"/><rect x=\"286\" y=\"314\" width=\"72\" height=\"30\" rx=\"8\"/></g></svg>"
+    },
+    {
+      "id": "no-witnesses",
+      "added": "2026-12-26T16:54:57Z",
+      "name": "No Witnesses",
+      "version": "0.3.5",
+      "author": "SilentProvider244",
+      "updated": "2026-12-28T02:54:55Z",
+      "category": "Gameplay",
+      "summary": "Quiet kills that nobody sees bring no wanted level, police officers included.",
+      "description": "Take someone out with a silenced weapon, a knife, your hands or a grab from behind, and it stays unknown as long as nobody but your target sees you. Walls and viewing direction count. If someone does see you, or you shoot loudly, the title decides as always; silence every witness before the report and it stays quiet. Officers who find a body call it in and search the place. A working security camera that sees you is a witness too.",
+      "library": "libno_witnesses.so",
+      "source": "https://github.com/SilentProvider244/no-witnesses/tree/f2b09fd1f199c56ffa4d43fd557cc2ec4d5ac472",
+      "prebuilt": {
+        "repo": "SilentProvider244/no-witnesses",
+        "tag": "v0.3.5",
+        "asset": "NoWitnesses-0.3.5.zip",
+        "sha256": "2cf173844585ee6fc68c3c2cfef0f382232fd842e918d01f19444a81d772b15b",
+        "size": 222963
+      },
+      "requires": [
+        "vise"
+      ],
+      "hotkeys": "",
+      "notes": "Written for title build 1.0.2.1, single player. Off in missions, cutscenes and vehicles, and while you are Iron Man or the Hulk; stars you already have stay. Security cameras are recognised by model, up to 30 m away, whichever way they point. How far officers see (50 m) can be changed in the mod settings, and officers finding bodies and cameras can be switched off there.",
+      "upstream": "https://github.com/SilentProvider244/no-witnesses",
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 48 48\">\n  <defs><linearGradient id=\"g\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#3b2a63\"/><stop offset=\"1\" stop-color=\"#120b26\"/></linearGradient></defs>\n  <rect width=\"48\" height=\"48\" fill=\"url(#g)\"/>\n  <path d=\"M7 24 C13 14 35 14 41 24 C35 34 13 34 7 24 Z\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/>\n  <circle cx=\"24\" cy=\"24\" r=\"5.5\" fill=\"#fff\"/>\n  <path d=\"M10 39 L38 9\" stroke=\"#120b26\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n  <path d=\"M10 39 L38 9\" stroke=\"#1fd0bf\" stroke-width=\"3.5\" stroke-linecap=\"round\"/>\n</svg>"
+    },
+    {
+      "id": "hulk-mode",
+      "added": "2026-12-27T21:05:05Z",
+      "name": "Hulk Mode (Riptide port)",
+      "version": "1.26.1-pengvin.5",
+      "author": "Dev-gu (Riptide), ACDevkit (Kerosene); PengVIn port by SilentProvider244",
+      "updated": "2026-12-28T02:54:53Z",
+      "category": "Gameplay",
+      "summary": "Port of Riptide's Hulk Mode: heavy hits, super jump, ground pound, thunderclap, hurling cars.",
+      "description": "Hulk Mode from Riptide 1.26.1 by Dev-gu as a native mod of its own, without Riptide's menu and other powers. Turn into the Hulk and back at any time on foot: heavy hits, a super jump, a grab and fling, a finisher, a ground pound that becomes a dive in the air, hurling people and cars, a thunderclap and a roar. Runs next to Kerosene.",
+      "library": "libhulk_mode.so",
+      "source": "https://github.com/SilentProvider244/hulk-mode-pengvin/tree/946bb78be1c88e729c2586fb65fd916987a71d38",
+      "cxx": true,
+      "prebuilt": {
+        "repo": "SilentProvider244/hulk-mode-pengvin",
+        "tag": "v1.26.1-pengvin.5",
+        "asset": "HulkMode-1.26.1-pengvin.5.zip",
+        "sha256": "c03fbb3c4ed978c1077e7b1336abfa6e3d27496c4da59d28b40d7782f232e6f3",
+        "size": 5841176
+      },
+      "requires": [],
+      "hotkeys": "Ctrl+Shift+G or L3 + D-Pad Right to change; as the Hulk: Left Mouse/X, Space, Y, B, Z, T, G, U",
+      "notes": "Written for title build 1.0.2.1, single player. The default keyboard toggle is Ctrl+Shift+G (registered through PengVIn's hotkey list and rebindable there; an older 0x2D saved in hulk-mode.ini is migrated once); on controller, L3 + D-Pad Right can overlap select-fire (D-Pad Right on foot). The other keys only act while you are the Hulk, on foot and unarmed, and overlap with other mods while transformed (webshooters on Left Mouse/Space, florinida-fr/vi-emotes on Y, outfit-bag/vi-emotes/villain-fps/aviator on B, florinida-fr/rykers-mod on Z, select-fire/florinida-fr on T, real-florida on G, leonida-map-tracker on U); no clash while you are not the Hulk. You cannot be hurt as the Hulk. Blows from Hulk's shockwave are attributed to the player too, so the police can react; polizei_reagiert = 0 in hulk-mode.ini drops police attribution for car blasts only (pedestrian hits and finishers still attribute to the player). Keys and strength can be changed in hulk-mode.ini in the mod's data folder. Runs next to Kerosene; keys are still polled while another mod's menu that does not take window focus (such as Kerosene's) is open while transformed, so close that menu before using Hulk moves.",
+      "upstream": "https://github.com/SilentProvider244/hulk-mode-pengvin",
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 48 48\"><rect width=\"48\" height=\"48\" fill=\"#2b1640\"/><path d=\"M4 42 L12 36 L18 41 L24 35 L30 41 L36 36 L44 42\" fill=\"none\" stroke=\"#c9a6ff\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M12 15 a4 4 0 0 1 6 -3 a4 4 0 0 1 6 -1 a4 4 0 0 1 6 1 a4 4 0 0 1 6 3 V25 a7 7 0 0 1 -7 7 H19 a7 7 0 0 1 -7 -7 Z\" fill=\"#5fbf3f\"/><path d=\"M18 13 V20 M24 12 V20 M30 13 V20\" stroke=\"#2f6b22\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M12 22 H27 a3 3 0 0 1 0 6 H20\" fill=\"none\" stroke=\"#2f6b22\" stroke-width=\"2.2\" stroke-linecap=\"round\"/></svg>"
+    },
+    {
+      "id": "radio-memory",
+      "added": "2026-12-27T01:57:56Z",
+      "name": "Radio Memory",
+      "version": "0.1.1",
+      "author": "SilentProvider244",
+      "updated": "2026-12-27T05:11:58Z",
+      "category": "Audio",
+      "summary": "Radio off stays off: the next car keeps the radio the way you left it.",
+      "description": "Every car has its own radio, so turning it off in one does nothing for the next. This mod remembers whether you had it on or off and sets the next car you drive the same way, also one a trainer spawned. Changing it while driving always counts, and your choice is kept between sessions.",
+      "library": "libradio_memory.so",
+      "source": "https://github.com/SilentProvider244/radio-memory/tree/e4c8fb37871b2edeeb35bf3e7b464bf6f1ec2128",
+      "prebuilt": {
+        "repo": "SilentProvider244/radio-memory",
+        "tag": "v0.1.1",
+        "asset": "RadioMemory-0.1.1.zip",
+        "sha256": "2bced4cce5178304392831caec0d50ade334d8c566d50998b7fb88f9b851d652",
+        "size": 213138
+      },
+      "requires": [
+        "vise"
+      ],
+      "hotkeys": "",
+      "notes": "Written for title build 1.0.2.1, single player. Remembers on or off, not the station. Only acts when you are the driver, never during a cutscene. Cars in story missions are set too, which can be switched off in the mod settings; songs the story plays itself are left alone. For a few seconds after getting in, the remembered state wins over a manual change.",
+      "upstream": "https://github.com/SilentProvider244/radio-memory",
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 48 48\"><rect width=\"48\" height=\"48\" fill=\"#1c1733\"/><path d=\"M14 17 L33 8\" stroke=\"#ffb84d\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><rect x=\"7\" y=\"17\" width=\"34\" height=\"22\" rx=\"4\" fill=\"#ff5c8a\"/><circle cx=\"17\" cy=\"28\" r=\"6.5\" fill=\"#1c1733\"/><circle cx=\"17\" cy=\"28\" r=\"2.4\" fill=\"#ffb84d\"/><path d=\"M28 24 H36 M28 32 H36\" stroke=\"#1c1733\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"31\" cy=\"24\" r=\"2.4\" fill=\"#fff4dc\"/></svg>"
+    },
+    {
+      "id": "quiet-radar",
+      "added": "2026-12-24T01:01:42Z",
+      "name": "Quiet Radar",
+      "version": "0.2.2",
+      "author": "SilentProvider244",
+      "updated": "2026-12-25T05:45:46Z",
+      "category": "World",
+      "summary": "Side job and bank icons only show on the radar when you are close.",
+      "description": "Side job icons (green, with a $) and banks no longer stick to the edge of the radar wherever you are. They show up when you are about 150 m away and stay on the pause map. Story missions and your waypoint are left alone; a switch covers mission icons too.",
+      "library": "libquiet_radar.so",
+      "source": "https://github.com/SilentProvider244/quiet-radar/tree/e31e7ab739213a1bfcd3cc618f6700ed93eacb36",
+      "prebuilt": {
+        "repo": "SilentProvider244/quiet-radar",
+        "tag": "v0.2.2-2",
+        "asset": "QuietRadar-0.2.2.zip",
+        "sha256": "517b2e183338e741347f69e43cc73ceb553ca89bd72ac7885de23c95ed4492f9",
+        "size": 188614
+      },
+      "requires": [],
+      "hotkeys": "",
+      "notes": "Only for title build 1.0.2.1. Uses the title's own short range rule for map icons: no code is patched and nothing is saved. Mod icons that match the same icon style see the same change (there is no way to tell them apart).",
+      "upstream": "https://github.com/SilentProvider244/quiet-radar",
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 48 48\">\n  <defs><linearGradient id=\"g\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#1fb5a8\"/><stop offset=\"1\" stop-color=\"#0b4a5c\"/></linearGradient></defs>\n  <rect width=\"48\" height=\"48\" fill=\"url(#g)\"/>\n  <circle cx=\"24\" cy=\"24\" r=\"16\" fill=\"#06303d\" fill-opacity=\".55\" stroke=\"#fff\" stroke-width=\"3\"/>\n  <circle cx=\"24\" cy=\"24\" r=\"8.5\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\".35\" stroke-width=\"1.5\"/>\n  <path d=\"M24 16.5 L29.5 30 L24 27 L18.5 30 Z\" fill=\"#fff\"/>\n  <circle cx=\"32.5\" cy=\"17\" r=\"3\" fill=\"#ffd23f\"/>\n</svg>"
+    },
+    {
+      "id": "open-all-interiors",
+      "added": "2026-12-25T19:12:52Z",
+      "name": "Open All Interiors",
+      "version": "1.0.0-pengvin.4",
+      "author": "AvixWinner (PengVIn port by SilentProvider244)",
+      "updated": "2026-12-26T04:20:09Z",
+      "category": "World",
+      "summary": "Unlocks doors as you walk up to them.",
+      "description": "Unlocks doors within about 30 m, and the entrances of listed buildings up to 80 m away. The VISE menu has more, off at first: places the story keeps closed, weapons indoors, holding stuck doors open and teleports to interiors.",
+      "library": "libopen_all_interiors.so",
+      "source": "https://github.com/SilentProvider244/open-all-interiors-pengvin/tree/22d60dbbcebe2e00eb842191a0b5aac9bd0142b9",
+      "cxx": false,
+      "prebuilt": {
+        "repo": "SilentProvider244/open-all-interiors-pengvin",
+        "tag": "v1.0.0-pengvin.4",
+        "asset": "OpenAllInteriors-1.0.0-pengvin.4.zip",
+        "sha256": "d54b6a87eef8d7537f5c31d385c584a48727181dcde8806c2ab451b4582d2830",
+        "size": 265561
+      },
+      "requires": [
+        "vise"
+      ],
+      "hotkeys": "None (VISE menu: Extensions, Open Access)",
+      "notes": "Doors, also the ones you aim at, are left alone in story missions and within 90 m of the eight bank vaults; each pause has a switch in the menu. Back up your saves before switching on \"Unlock all story places\": it changes what the story allows. Works on title 1.0.2.1. Report problems with this port to its own repository, not to AvixWinner.",
+      "upstream": "https://github.com/AvixWinner/open-all-interiors",
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 48 48\">\n  <defs>\n    <linearGradient id=\"g\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#7b5cff\"/><stop offset=\"1\" stop-color=\"#2a1666\"/></linearGradient>\n    <linearGradient id=\"l\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffe58a\"/><stop offset=\"1\" stop-color=\"#ffb52e\"/></linearGradient>\n  </defs>\n  <rect width=\"48\" height=\"48\" fill=\"url(#g)\"/>\n  <path d=\"M15 39 H34 L42 48 H15 Z\" fill=\"#ffd23f\" fill-opacity=\".35\"/>\n  <rect x=\"15\" y=\"9\" width=\"19\" height=\"30\" fill=\"url(#l)\"/>\n  <path d=\"M13.5 39 V7.5 H35.5 V39\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>\n  <path d=\"M15 9 L26 13 V43.5 L15 39 Z\" fill=\"#1d0f4a\" stroke=\"#fff\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/>\n  <circle cx=\"22.8\" cy=\"27.5\" r=\"1.8\" fill=\"#ffd23f\"/>\n</svg>"
+    }
+  ]
+}
