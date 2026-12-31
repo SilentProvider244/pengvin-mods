@@ -6,19 +6,19 @@
       "id": "vironman",
       "added": "2026-12-30T00:48:02Z",
       "name": "Iron Man v2 (VIronMan port)",
-      "version": "2.0.0-pengvin.6",
+      "version": "2.0.0-pengvin.7",
       "author": "ApolloVulpez; PengVIn port by SilentProvider244",
-      "updated": "2026-12-30T22:38:00Z",
+      "updated": "2026-12-31T00:53:36Z",
       "category": "Gameplay",
       "summary": "Port of ApolloVulpez' VIronMan: the Mark 85 suit with flight, repulsors, laser, rockets and helmet display.",
       "description": "VIronMan 0.3.0 by ApolloVulpez, ported to PengVIn. The suit forms out of the arc reactor, flies up to supersonic speed and has repulsors, a chest repulsor, darts, rockets and a cutting laser, with a working helmet display. Original mod: https://github.com/ApolloVulpez/VIronMan. The police react to the suit by default; a switch in the mod's settings turns that off. English and German.",
       "library": "libvironman.so",
       "prebuilt": {
         "repo": "SilentProvider244/iron-man-pengvin",
-        "tag": "v2.0.0-pengvin.6",
-        "asset": "iron-man-v2.0.0-pengvin.6.zip",
-        "sha256": "05f29dc9bbb19c58d272be2666627a42c3de6ecb600bc83e129adc8e37d766fc",
-        "size": 19454490
+        "tag": "v2.0.0-pengvin.7",
+        "asset": "iron-man-v2.0.0-pengvin.7.zip",
+        "sha256": "41b9605c2cf76ba56e8ba382efa544779467f487b3ef545aae47ed2ff0fc6279",
+        "size": 19750027
       },
       "requires": [
         "vise"
@@ -200,7 +200,7 @@
       "name": "Radio Memory",
       "version": "0.1.2",
       "author": "SilentProvider244",
-      "updated": "2026-12-30T21:55:00Z",
+      "updated": "2026-12-30T21:53:43Z",
       "category": "Audio",
       "summary": "Radio off stays off: the next car keeps the radio the way you left it.",
       "description": "Every car has its own radio, so turning it off in one does nothing for the next. This mod remembers whether you had it on or off and sets the next car you drive the same way, also one a trainer spawned. Changing it while driving always counts, and your choice is kept between sessions.",
