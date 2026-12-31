@@ -117,20 +117,20 @@
       "id": "cage-nights",
       "added": "2026-12-25T21:18:21Z",
       "name": "Cage Nights",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "author": "SilentProvider244",
-      "updated": "2026-12-31T02:26:54Z",
+      "updated": "2026-12-31T02:44:32Z",
       "category": "Gameplay",
       "summary": "Illegal cage fights after dark: six cages, 22 voiced fighters, bets, survival and a belt.",
       "description": "Six cages are marked on the map, and fights run from 22:00 to 6:00. Talk to Crane, walk in through the gate and box three rounds with the title's own fists, with a referee, knockdowns and the count. Climb five rungs to a belt, take on a full card, try Survival or Survival Hardcore, or bet on two strangers. No weapons and no police around the cage.",
       "library": "libcage_nights.so",
-      "source": "https://github.com/SilentProvider244/cage-nights/tree/c6bafdd696a85269be47f404c4d3e9523a51da9c",
+      "source": "https://github.com/SilentProvider244/cage-nights/tree/214b1024a7a8bce4e363a05535b5edab0437551a",
       "prebuilt": {
         "repo": "SilentProvider244/cage-nights",
-        "tag": "v1.2.1",
-        "asset": "CageNights-1.2.1.zip",
-        "sha256": "aa92a4dec3f71bf68633a02a1eaa87f8cc6b7a74574e35bb67f3e6cf3af15935",
-        "size": 32603432
+        "tag": "v1.2.2",
+        "asset": "CageNights-1.2.2.zip",
+        "sha256": "ba52c225f228310cfb0198c9380ad8161b601f93d44918863ce463d52cbccfed",
+        "size": 32603092
       },
       "requires": [
         "vise"
