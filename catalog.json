@@ -82,6 +82,58 @@
       "notes": "Needs VISE 1.2.1 or newer. The first start after installing or updating, the mod sets itself up and asks you to restart the game once. After removing it, also delete mods/.pengvin/data/vise/packages/superman. Please report problems with the port to the port, not to the author of the mod.",
       "upstream": "https://github.com/iDannyMZ/SuperGTA",
       "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 48 48\"><rect width=\"48\" height=\"48\" fill=\"#12233f\"/><path d=\"M4 38 20 25M8 43 24 30M3 30 15 21\" stroke=\"#f2c230\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M17 31c-1 5-5 9-10 11 2-6 3-11 8-15z\" fill=\"#d6322e\"/><path d=\"M15 29 30 15l4 4-14 15z\" fill=\"#3f7fe0\"/><circle cx=\"35\" cy=\"14.5\" r=\"4.2\" fill=\"#f0c7a0\"/><path d=\"M31 21l10-1\" stroke=\"#3f7fe0\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><circle cx=\"42.5\" cy=\"19.8\" r=\"2.3\" fill=\"#f0c7a0\"/></svg>"
+    },
+    {
+      "id": "vi-interiors",
+      "added": "2026-12-31T21:24:03Z",
+      "name": "VI Interiors (port)",
+      "version": "0.7.1-win.18-pengvin.1",
+      "author": "PhialsBasement and CrumbleCode; PengVIn port by SilentProvider244",
+      "updated": "2026-12-31T21:22:45Z",
+      "category": "World",
+      "summary": "215 locked buildings just opened: walk into homes, shops, a hotel and more.",
+      "description": "Walk in through real doors, without loading screens, and find people inside: homes, shops, a hotel, a motel, a church, a gym, a pawn shop, a pizza place and more. Most homes are locked until you break in, and every building has a door on the map. The mod makes the buildings from your own files at the first start; restart once when it says it is done. Messages in English and German.",
+      "library": "libvi_interiors.so",
+      "prebuilt": {
+        "repo": "SilentProvider244/vi-interiors-pengvin",
+        "tag": "v0.7.1-win.18-pengvin.1",
+        "asset": "VI-Interiors-0.7.1-win.18-pengvin.1.zip",
+        "sha256": "a46c85c44728ce58c3b80262051709089ca9f17aed0f143357325672bdd1a202",
+        "size": 38400908
+      },
+      "requires": [],
+      "abi": "1.8",
+      "hotkeys": "",
+      "notes": "Port of the Windows version 0.7.1-win.18 (https://github.com/CrumbleCode/vi-interiors-win); source at github.com/SilentProvider244/vi-interiors-pengvin. Only for title build 1.0.2.1, single player. The first start needs a loaded save and about 420 MB in the mod's data folder; if the mod asks for it, drive a few blocks away so that it can finish. A building whose files another mod replaces is left out: with Real Florida these are two of the 215. The share of locked homes, the people and the map icons can be changed in the mod settings.",
+      "upstream": "https://github.com/PhialsBasement/vi-interiors",
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 48 48\">\n  <defs><linearGradient id=\"g\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ff8a4c\"/><stop offset=\"1\" stop-color=\"#7a1f5c\"/></linearGradient></defs>\n  <rect width=\"48\" height=\"48\" fill=\"url(#g)\"/>\n  <path d=\"M7 24 24 10l17 14v15H7z\" fill=\"#2a0f2b\"/>\n  <path d=\"M18 39V23h12v16z\" fill=\"#ffe08a\"/>\n  <path d=\"M18 39V23l8 3v16z\" fill=\"#fff\"/>\n  <circle cx=\"24\" cy=\"33\" r=\"1.2\" fill=\"#7a1f5c\"/>\n</svg>"
+    },
+    {
+      "id": "home-invasions",
+      "added": "2026-12-31T21:24:03Z",
+      "name": "Home Invasions (port)",
+      "version": "0.6.0-pengvin.2",
+      "author": "CrumbleCode; PengVIn port by SilentProvider244",
+      "updated": "2026-12-31T21:24:02Z",
+      "category": "Gameplay",
+      "summary": "Break in, grab the loot, crack the safe and vanish before the police arrive.",
+      "description": "Turns the homes of VI Interiors into scores. Kick the door in or use the snap gun, take cash and jewels off tables and beds, open the safe with force or with the code, and beat the alarm. The people inside hide, run, call the police or fight back, a few are armed, and some homes have a guard dog. No stars until somebody calls. Messages in English and German.",
+      "library": "libhome_invasions.so",
+      "prebuilt": {
+        "repo": "SilentProvider244/home-invasions-pengvin",
+        "tag": "v0.6.0-pengvin.2",
+        "asset": "Home-Invasions-0.6.0-pengvin.2.zip",
+        "sha256": "7410900c4a953450e28235ffb7373c01361cf227619f127cf4a369c9a3839740",
+        "size": 705071
+      },
+      "requires": [
+        "vi-interiors"
+      ],
+      "abi": "1.8",
+      "hotkeys": "",
+      "notes": "Port of Home Invasions 0.6.0; source at github.com/SilentProvider244/home-invasions-pengvin. Only for title build 1.0.2.1, single player. Works once VI Interiors has made its buildings and you have restarted. Uses the title's own buttons, no extra hotkeys. As in the original, it takes the doors of VI Interiors off the map; a setting keeps them there. Police, residents, dogs, safes, alarms and the alarm's volume can be changed in the mod settings.",
+      "upstream": "https://github.com/CrumbleCode/home-invasions",
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 48 48\">\n  <rect width=\"48\" height=\"48\" fill=\"#101a33\"/>\n  <circle cx=\"38\" cy=\"10\" r=\"4.5\" fill=\"#f4e6b0\"/>\n  <path d=\"M6 25 24 11l18 14v15H6z\" fill=\"#2b3a63\"/>\n  <path d=\"M19 40V25h10v15z\" fill=\"#0b1020\"/>\n  <path d=\"M29 40V25l7 4v13z\" fill=\"#d9483b\"/>\n  <circle cx=\"33.6\" cy=\"34\" r=\"1.2\" fill=\"#fff\"/>\n</svg>"
     }
   ],
   "linked": [
