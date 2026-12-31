@@ -197,20 +197,20 @@
       "id": "no-witnesses",
       "added": "2026-12-26T16:54:57Z",
       "name": "No Witnesses",
-      "version": "0.3.5",
+      "version": "0.3.6",
       "author": "SilentProvider244",
-      "updated": "2026-12-28T02:54:55Z",
+      "updated": "2026-12-31T21:35:59Z",
       "category": "Gameplay",
       "summary": "Quiet kills that nobody sees bring no wanted level, police officers included.",
       "description": "Take someone out with a silenced weapon, a knife, your hands or a grab from behind, and it stays unknown as long as nobody but your target sees you. Walls and viewing direction count. If someone does see you, or you shoot loudly, the title decides as always; silence every witness before the report and it stays quiet. Officers who find a body call it in and search the place. A working security camera that sees you is a witness too.",
       "library": "libno_witnesses.so",
-      "source": "https://github.com/SilentProvider244/no-witnesses/tree/f2b09fd1f199c56ffa4d43fd557cc2ec4d5ac472",
+      "source": "https://github.com/SilentProvider244/no-witnesses/tree/52e9dfb7c06c52058e1f95a32f174c0276fad218",
       "prebuilt": {
         "repo": "SilentProvider244/no-witnesses",
-        "tag": "v0.3.5",
-        "asset": "NoWitnesses-0.3.5.zip",
-        "sha256": "2cf173844585ee6fc68c3c2cfef0f382232fd842e918d01f19444a81d772b15b",
-        "size": 222963
+        "tag": "v0.3.6",
+        "asset": "NoWitnesses-0.3.6.zip",
+        "sha256": "22f36f12397684d1aa3ec8cf9ce9e4f7cfd80ebe89a2e7253db3a5a7e99c45b6",
+        "size": 224917
       },
       "requires": [
         "vise"
