@@ -6,25 +6,25 @@
       "id": "vironman",
       "added": "2026-12-30T00:48:02Z",
       "name": "Iron Man v2 (VIronMan port)",
-      "version": "2.0.0-pengvin.7",
+      "version": "2.1.0-pengvin.1",
       "author": "ApolloVulpez; PengVIn port by SilentProvider244",
-      "updated": "2026-12-31T00:53:36Z",
+      "updated": "2026-12-31T20:14:15Z",
       "category": "Gameplay",
       "summary": "Port of ApolloVulpez' VIronMan: the Mark 85 suit with flight, repulsors, laser, rockets and helmet display.",
-      "description": "VIronMan 0.3.0 by ApolloVulpez, ported to PengVIn. The suit forms out of the arc reactor, flies up to supersonic speed and has repulsors, a chest repulsor, darts, rockets and a cutting laser, with a working helmet display. Original mod: https://github.com/ApolloVulpez/VIronMan. The police react to the suit by default; a switch in the mod's settings turns that off. English and German.",
+      "description": "VIronMan 0.3.1 by ApolloVulpez, ported to PengVIn. The suit forms out of the arc reactor, flies up to supersonic speed and has repulsors, a chest repulsor, darts, rockets and a cutting laser, with a working helmet display. Original mod: https://github.com/ApolloVulpez/VIronMan. The police react to the suit by default; a switch in the mod's settings turns that off. English and German.",
       "library": "libvironman.so",
       "prebuilt": {
         "repo": "SilentProvider244/iron-man-pengvin",
-        "tag": "v2.0.0-pengvin.7",
-        "asset": "iron-man-v2.0.0-pengvin.7.zip",
-        "sha256": "41b9605c2cf76ba56e8ba382efa544779467f487b3ef545aae47ed2ff0fc6279",
-        "size": 19750027
+        "tag": "v2.1.0-pengvin.1",
+        "asset": "iron-man-v2.1.0-pengvin.1.zip",
+        "sha256": "90dc7676096e4134bf9778806bbf6dae1e786bcf5b10b8281d323382ca8c613e",
+        "size": 21824456
       },
       "requires": [
         "vise"
       ],
       "abi": "1.9",
-      "hotkeys": "Pick the arc reactor in the weapon wheel, then N or RB + D-pad down: suit on/off; F8 or LB + RB: flight; F7: helmet display",
+      "hotkeys": "Pick the arc reactor in the weapon wheel, then N or RB + D-pad down: suit on/off; F8 or LB + RB: flight; B or RB + L3: open the helmet; F7: helmet display",
       "notes": "If you have v1 (folder iron-man), switch it off: only one Iron Man at a time. Keys can be changed in the mod's settings. Please report problems with the port to the port, not to the author of the mod.",
       "upstream": "https://github.com/ApolloVulpez/VIronMan",
       "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 48 48\"><rect width=\"48\" height=\"48\" fill=\"#14202e\"/><circle cx=\"24\" cy=\"24\" r=\"16\" fill=\"none\" stroke=\"#c8372d\" stroke-width=\"4\"/><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"none\" stroke=\"#8fe3ff\" stroke-width=\"2.5\" stroke-dasharray=\"5 2.8\"/><circle cx=\"24\" cy=\"24\" r=\"5.5\" fill=\"#d8f7ff\"/></svg>"
