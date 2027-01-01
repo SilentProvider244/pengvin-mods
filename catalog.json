@@ -197,26 +197,26 @@
       "id": "no-witnesses",
       "added": "2026-12-26T16:54:57Z",
       "name": "No Witnesses",
-      "version": "0.3.6",
+      "version": "0.4.1",
       "author": "SilentProvider244",
-      "updated": "2026-12-31T21:35:59Z",
+      "updated": "2027-01-01T16:32:26Z",
       "category": "Gameplay",
-      "summary": "Quiet kills that nobody sees bring no wanted level, police officers included.",
-      "description": "Take someone out with a silenced weapon, a knife, your hands or a grab from behind, and it stays unknown as long as nobody but your target sees you. Walls and viewing direction count. If someone does see you, or you shoot loudly, the title decides as always; silence every witness before the report and it stays quiet. Officers who find a body call it in and search the place. A working security camera that sees you is a witness too.",
+      "summary": "Quiet kills that nobody sees bring no wanted level, police officers included. Witnesses can be threatened or bribed.",
+      "description": "Take someone out with a silenced weapon, a knife, your hands or a grab from behind, and it stays unknown as long as nobody but your target sees you. Walls and viewing direction count. If someone does see you, or you shoot loudly, the title decides as always; silence every witness before the report and it stays quiet. Officers who find a body call it in and search the place. A working security camera that sees you is a witness too. Until a witness calls, hold a gun on them up close or offer $250 and they keep quiet.",
       "library": "libno_witnesses.so",
-      "source": "https://github.com/SilentProvider244/no-witnesses/tree/52e9dfb7c06c52058e1f95a32f174c0276fad218",
+      "source": "https://github.com/SilentProvider244/no-witnesses/tree/9c15b70c8f363db838c9b7e78924f090a7abf671",
       "prebuilt": {
         "repo": "SilentProvider244/no-witnesses",
-        "tag": "v0.3.6",
-        "asset": "NoWitnesses-0.3.6.zip",
-        "sha256": "22f36f12397684d1aa3ec8cf9ce9e4f7cfd80ebe89a2e7253db3a5a7e99c45b6",
-        "size": 224917
+        "tag": "v0.4.1",
+        "asset": "NoWitnesses-0.4.1.zip",
+        "sha256": "9b7da58b7623a9c18b995a3ca69987184cd2fd59c56ea8abb81f57a895f26f84",
+        "size": 229419
       },
       "requires": [
         "vise"
       ],
       "hotkeys": "",
-      "notes": "Written for title build 1.0.2.1, single player. Off in missions, cutscenes and vehicles, and while you are Iron Man or the Hulk; stars you already have stay. Security cameras are recognised by model, up to 30 m away, whichever way they point. How far officers see (50 m) can be changed in the mod settings, and officers finding bodies and cameras can be switched off there.",
+      "notes": "Written for title build 1.0.2.1, single player. Off in missions, cutscenes and vehicles, and while you are Iron Man or the Hulk; stars you already have stay. Security cameras are recognised by model, up to 30 m away, whichever way they point. How far officers see (50 m) can be changed in the mod settings, and officers finding bodies, cameras and talking to witnesses can be switched off there.",
       "upstream": "https://github.com/SilentProvider244/no-witnesses",
       "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 48 48\">\n  <defs><linearGradient id=\"g\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#3b2a63\"/><stop offset=\"1\" stop-color=\"#120b26\"/></linearGradient></defs>\n  <rect width=\"48\" height=\"48\" fill=\"url(#g)\"/>\n  <path d=\"M7 24 C13 14 35 14 41 24 C35 34 13 34 7 24 Z\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/>\n  <circle cx=\"24\" cy=\"24\" r=\"5.5\" fill=\"#fff\"/>\n  <path d=\"M10 39 L38 9\" stroke=\"#120b26\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n  <path d=\"M10 39 L38 9\" stroke=\"#1fd0bf\" stroke-width=\"3.5\" stroke-linecap=\"round\"/>\n</svg>"
     },
