@@ -31,7 +31,7 @@ Already have one of these mods, unpacked by hand or from PengVIn's own list? Rem
 | [Cage Nights](https://github.com/SilentProvider244/cage-nights) | Cage fights with bets | Our own |
 | [No Witnesses](https://github.com/SilentProvider244/no-witnesses) | No wanted level for what nobody saw | Our own |
 | [Radio Memory](https://github.com/SilentProvider244/radio-memory) | Cars remember whether the radio was on | Our own |
-| [Quiet Radar](https://github.com/SilentProvider244/quiet-radar) | Far icons no longer stick to the edge of the radar | Our own |
+| [Quiet Radar](https://github.com/SilentProvider244/quiet-radar) | Choose where map icons are shown, those of other mods too | Our own |
 
 The ports are the work of their authors, we only made them run on PengVIn. Credits and licences are in each mod's repository. Every download is checked against the SHA-256 in [catalog.json](catalog.json).
 
