@@ -197,20 +197,20 @@
       "id": "no-witnesses",
       "added": "2026-12-26T16:54:57Z",
       "name": "No Witnesses",
-      "version": "0.4.1",
+      "version": "0.4.2",
       "author": "SilentProvider244",
-      "updated": "2027-01-01T16:32:26Z",
+      "updated": "2027-01-01T21:14:18Z",
       "category": "Gameplay",
       "summary": "Quiet kills that nobody sees bring no wanted level, police officers included. Witnesses can be threatened or bribed.",
-      "description": "Take someone out with a silenced weapon, a knife, your hands or a grab from behind, and it stays unknown as long as nobody but your target sees you. Walls and viewing direction count. If someone does see you, or you shoot loudly, the title decides as always; silence every witness before the report and it stays quiet. Officers who find a body call it in and search the place. A working security camera that sees you is a witness too. Until a witness calls, hold a gun on them up close or offer $250 and they keep quiet.",
+      "description": "Take someone out with a silenced weapon, a knife, your hands or a grab from behind, and it stays unknown as long as nobody but your target sees you. Walls and viewing direction count. If someone does see you, or you shoot loudly, the title decides as always; silence every witness before the report and it stays quiet. Officers who find a body call it in and search the place. A working security camera that sees you is a witness too. Until a witness calls, hold a gun on them up close, or walk up without aiming: they stop for a moment and you can offer $250 to keep them quiet.",
       "library": "libno_witnesses.so",
-      "source": "https://github.com/SilentProvider244/no-witnesses/tree/9c15b70c8f363db838c9b7e78924f090a7abf671",
+      "source": "https://github.com/SilentProvider244/no-witnesses/tree/c1b2eb5f641a12b06426ae407950cd58720e09e0",
       "prebuilt": {
         "repo": "SilentProvider244/no-witnesses",
-        "tag": "v0.4.1",
-        "asset": "NoWitnesses-0.4.1.zip",
-        "sha256": "9b7da58b7623a9c18b995a3ca69987184cd2fd59c56ea8abb81f57a895f26f84",
-        "size": 229419
+        "tag": "v0.4.2",
+        "asset": "NoWitnesses-0.4.2.zip",
+        "sha256": "d538bfd4b6440aad9429da3cb3a15ee120cf0d7081cf7a37047d591b2b0cbe93",
+        "size": 230538
       },
       "requires": [
         "vise"
