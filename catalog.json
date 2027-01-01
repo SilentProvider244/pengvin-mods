@@ -87,51 +87,51 @@
       "id": "vi-interiors",
       "added": "2026-12-31T21:24:03Z",
       "name": "VI Interiors (port)",
-      "version": "0.7.1-win.18-pengvin.2",
+      "version": "0.7.1-win.18-pengvin.4",
       "author": "PhialsBasement and CrumbleCode; PengVIn port by SilentProvider244",
-      "updated": "2026-12-31T21:27:20Z",
+      "updated": "2027-01-01T02:45:00Z",
       "category": "World",
       "summary": "215 locked buildings just opened: walk into homes, shops, a hotel and more.",
       "description": "Walk in through real doors, without loading screens, and find people inside: homes, shops, a hotel, a motel, a church, a gym, a pawn shop, a pizza place and more. Most homes are locked until you break in, and every building has a door on the map. The mod makes the buildings from your own files at the first start; restart once when it says it is done. Messages in English and German.",
       "library": "libvi_interiors.so",
       "prebuilt": {
         "repo": "SilentProvider244/vi-interiors-pengvin",
-        "tag": "v0.7.1-win.18-pengvin.2",
-        "asset": "VI-Interiors-0.7.1-win.18-pengvin.2.zip",
-        "sha256": "dee4026e4a037fa7b2c1645abd3c02afb1c8ba8a5fa0ddbbbae9051ca1e6be74",
-        "size": 38402403
+        "tag": "v0.7.1-win.18-pengvin.4",
+        "asset": "VI-Interiors-0.7.1-win.18-pengvin.4.zip",
+        "sha256": "89e011eba543236dc23b0c0a25dc1c09ead5dd4c92f1d5dfbcadcc3387139414",
+        "size": 38409306
       },
       "requires": [],
       "abi": "1.8",
       "hotkeys": "",
-      "notes": "Port of the Windows version 0.7.1-win.18 (https://github.com/CrumbleCode/vi-interiors-win); source at github.com/SilentProvider244/vi-interiors-pengvin. Only for title build 1.0.2.1, single player. The first start needs a loaded save and about 420 MB in the mod's data folder; if the mod asks for it, drive a few blocks away so that it can finish. A building whose files another mod replaces is left out: with Real Florida these are two of the 215. The share of locked homes, the people and the map icons can be changed in the mod settings.",
-      "upstream": "https://github.com/PhialsBasement/vi-interiors",
+      "notes": "Port of the Windows version 0.7.1-win.18 by CrumbleCode, which continues https://github.com/PhialsBasement/vi-interiors; source at github.com/SilentProvider244/vi-interiors-pengvin. Only for title build 1.0.2.1, single player. The first start needs a loaded save and about 420 MB in the mod's data folder; if the mod asks for it, drive a few blocks away so that it can finish. A building whose files another mod replaces is left out: with Real Florida these are two of the 215. The mod turns off the title's signature check for archives in memory, so that the packs it makes load; no file of the title is changed. The share of locked homes, the people and the map icons can be changed in the mod settings.",
+      "upstream": "https://github.com/CrumbleCode/vi-interiors-win",
       "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 48 48\">\n  <defs><linearGradient id=\"g\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ff8a4c\"/><stop offset=\"1\" stop-color=\"#7a1f5c\"/></linearGradient></defs>\n  <rect width=\"48\" height=\"48\" fill=\"url(#g)\"/>\n  <path d=\"M7 24 24 10l17 14v15H7z\" fill=\"#2a0f2b\"/>\n  <path d=\"M18 39V23h12v16z\" fill=\"#ffe08a\"/>\n  <path d=\"M18 39V23l8 3v16z\" fill=\"#fff\"/>\n  <circle cx=\"24\" cy=\"33\" r=\"1.2\" fill=\"#7a1f5c\"/>\n</svg>"
     },
     {
       "id": "home-invasions",
       "added": "2026-12-31T21:24:03Z",
       "name": "Home Invasions (port)",
-      "version": "0.6.0-pengvin.2",
+      "version": "0.6.0-pengvin.3",
       "author": "CrumbleCode; PengVIn port by SilentProvider244",
-      "updated": "2026-12-31T21:24:02Z",
+      "updated": "2027-01-01T02:45:10Z",
       "category": "Gameplay",
       "summary": "Break in, grab the loot, crack the safe and vanish before the police arrive.",
       "description": "Turns the homes of VI Interiors into scores. Kick the door in or use the snap gun, take cash and jewels off tables and beds, open the safe with force or with the code, and beat the alarm. The people inside hide, run, call the police or fight back, a few are armed, and some homes have a guard dog. No stars until somebody calls. Messages in English and German.",
       "library": "libhome_invasions.so",
       "prebuilt": {
         "repo": "SilentProvider244/home-invasions-pengvin",
-        "tag": "v0.6.0-pengvin.2",
-        "asset": "Home-Invasions-0.6.0-pengvin.2.zip",
-        "sha256": "7410900c4a953450e28235ffb7373c01361cf227619f127cf4a369c9a3839740",
-        "size": 705071
+        "tag": "v0.6.0-pengvin.3",
+        "asset": "Home-Invasions-0.6.0-pengvin.3.zip",
+        "sha256": "cb7f9e2ac25f89cbb35ad0979c37c14af4b2ec66261efd82df34d6e07ecde017",
+        "size": 705862
       },
       "requires": [
         "vi-interiors"
       ],
       "abi": "1.8",
       "hotkeys": "",
-      "notes": "Port of Home Invasions 0.6.0; source at github.com/SilentProvider244/home-invasions-pengvin. Only for title build 1.0.2.1, single player. Works once VI Interiors has made its buildings and you have restarted. Uses the title's own buttons, no extra hotkeys. As in the original, it takes the doors of VI Interiors off the map; a setting keeps them there. Police, residents, dogs, safes, alarms and the alarm's volume can be changed in the mod settings.",
+      "notes": "Port of Home Invasions 0.6.0; source at github.com/SilentProvider244/home-invasions-pengvin. Only for title build 1.0.2.1, single player. Works once VI Interiors has made its buildings and you have restarted. Uses the title's own buttons, no extra hotkeys; at the keypad of a safe, aim or Backspace leaves it. As in the original, it takes the doors of VI Interiors off the map; a setting keeps them there. Police, residents, dogs, safes, alarms and the alarm's volume can be changed in the mod settings.",
       "upstream": "https://github.com/CrumbleCode/home-invasions",
       "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 48 48\">\n  <rect width=\"48\" height=\"48\" fill=\"#101a33\"/>\n  <circle cx=\"38\" cy=\"10\" r=\"4.5\" fill=\"#f4e6b0\"/>\n  <path d=\"M6 25 24 11l18 14v15H6z\" fill=\"#2b3a63\"/>\n  <path d=\"M19 40V25h10v15z\" fill=\"#0b1020\"/>\n  <path d=\"M29 40V25l7 4v13z\" fill=\"#d9483b\"/>\n  <circle cx=\"33.6\" cy=\"34\" r=\"1.2\" fill=\"#fff\"/>\n</svg>"
     }
@@ -302,27 +302,27 @@
       "id": "open-all-interiors",
       "added": "2026-12-25T19:12:52Z",
       "name": "Open All Interiors",
-      "version": "1.0.0-pengvin.4",
+      "version": "1.0.0-pengvin.6",
       "author": "AvixWinner (PengVIn port by SilentProvider244)",
-      "updated": "2026-12-26T04:20:09Z",
+      "updated": "2027-01-01T02:45:15Z",
       "category": "World",
-      "summary": "Unlocks doors as you walk up to them.",
-      "description": "Unlocks doors within about 30 m, and the entrances of listed buildings up to 80 m away. The VISE menu has more, off at first: places the story keeps closed, weapons indoors, holding stuck doors open and teleports to interiors.",
+      "summary": "Every locked house with rooms inside opens as you walk up to it.",
+      "description": "Unlocks every locked door within 60 m, found in the title's own door list, so houses that are on no list open too. A house without a real door or without rooms stays as it is. The VISE menu has more, off at first: doors that stay shut until you break them open, places the story keeps closed, weapons indoors, holding stuck doors open and teleports to interiors.",
       "library": "libopen_all_interiors.so",
-      "source": "https://github.com/SilentProvider244/open-all-interiors-pengvin/tree/22d60dbbcebe2e00eb842191a0b5aac9bd0142b9",
+      "source": "https://github.com/SilentProvider244/open-all-interiors-pengvin/tree/133d1942756dd2ad660c29848a8e775bed662d50",
       "cxx": false,
       "prebuilt": {
         "repo": "SilentProvider244/open-all-interiors-pengvin",
-        "tag": "v1.0.0-pengvin.4",
-        "asset": "OpenAllInteriors-1.0.0-pengvin.4.zip",
-        "sha256": "d54b6a87eef8d7537f5c31d385c584a48727181dcde8806c2ab451b4582d2830",
-        "size": 265561
+        "tag": "v1.0.0-pengvin.6",
+        "asset": "OpenAllInteriors-1.0.0-pengvin.6.zip",
+        "sha256": "752173c2a60905b9d3d0efd96c10c2ba8fe7fed010a21c840b7a40ed73e6e4a8",
+        "size": 274993
       },
       "requires": [
         "vise"
       ],
       "hotkeys": "None (VISE menu: Extensions, Open Access)",
-      "notes": "Doors, also the ones you aim at, are left alone in story missions and within 90 m of the eight bank vaults; each pause has a switch in the menu. Back up your saves before switching on \"Unlock all story places\": it changes what the story allows. Works on title 1.0.2.1. Report problems with this port to its own repository, not to AvixWinner.",
+      "notes": "Doors, also the ones you aim at, are left alone in story missions and within 90 m of the eight bank vaults; each pause has a switch in the menu. Back up your saves before switching on \"Unlock all story places\": it changes what the story allows. Buildings of VI Interiors keep their own locks. Works on title 1.0.2.1. Report problems with this port to its own repository, not to AvixWinner.",
       "upstream": "https://github.com/AvixWinner/open-all-interiors",
       "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 48 48\">\n  <defs>\n    <linearGradient id=\"g\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#7b5cff\"/><stop offset=\"1\" stop-color=\"#2a1666\"/></linearGradient>\n    <linearGradient id=\"l\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffe58a\"/><stop offset=\"1\" stop-color=\"#ffb52e\"/></linearGradient>\n  </defs>\n  <rect width=\"48\" height=\"48\" fill=\"url(#g)\"/>\n  <path d=\"M15 39 H34 L42 48 H15 Z\" fill=\"#ffd23f\" fill-opacity=\".35\"/>\n  <rect x=\"15\" y=\"9\" width=\"19\" height=\"30\" fill=\"url(#l)\"/>\n  <path d=\"M13.5 39 V7.5 H35.5 V39\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>\n  <path d=\"M15 9 L26 13 V43.5 L15 39 Z\" fill=\"#1d0f4a\" stroke=\"#fff\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/>\n  <circle cx=\"22.8\" cy=\"27.5\" r=\"1.8\" fill=\"#ffd23f\"/>\n</svg>"
     }
