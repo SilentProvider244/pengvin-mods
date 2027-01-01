@@ -112,19 +112,19 @@
       "id": "home-invasions",
       "added": "2026-12-31T21:24:03Z",
       "name": "Home Invasions (port)",
-      "version": "0.6.0-pengvin.9",
+      "version": "0.6.0-pengvin.10",
       "author": "CrumbleCode; PengVIn port by SilentProvider244",
-      "updated": "2027-01-01T16:30:22Z",
+      "updated": "2027-01-01T20:53:33Z",
       "category": "Gameplay",
       "summary": "Break in, grab the loot, crack the safe and vanish before the police arrive.",
       "description": "Turns the homes of VI Interiors into scores. Kick the door in or use the snap gun, take cash and jewels off tables and beds, open the safe with force or with the code, and beat the alarm. The people inside hide, run, call the police or fight back, a few are armed, and some homes have a guard dog. No stars until somebody calls. Optional break-in jobs: somebody wants a certain thing out of a certain home and pays at another door. Messages in English and German.",
       "library": "libhome_invasions.so",
       "prebuilt": {
         "repo": "SilentProvider244/home-invasions-pengvin",
-        "tag": "v0.6.0-pengvin.9",
-        "asset": "home-invasions-0.6.0-pengvin.9.zip",
-        "sha256": "4afa0352b27d26b47c3a7145ed87d42b0c129dbbdd61a191da72203f3e0eb31b",
-        "size": 691986
+        "tag": "v0.6.0-pengvin.10",
+        "asset": "home-invasions-0.6.0-pengvin.10.zip",
+        "sha256": "30ccea2764e48dfc0a4bd9cf9413e792ecacc1eb1bfb678a0070c59547b37d6c",
+        "size": 706281
       },
       "requires": [
         "vi-interiors"
