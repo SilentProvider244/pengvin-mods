@@ -302,21 +302,21 @@
       "id": "open-all-interiors",
       "added": "2026-12-25T19:12:52Z",
       "name": "Open All Interiors",
-      "version": "1.0.0-pengvin.6",
+      "version": "1.0.0-pengvin.7",
       "author": "AvixWinner (PengVIn port by SilentProvider244)",
-      "updated": "2027-01-01T02:45:15Z",
+      "updated": "2027-01-01T17:05:06Z",
       "category": "World",
       "summary": "Every locked house with rooms inside opens as you walk up to it.",
       "description": "Unlocks every locked door within 60 m, found in the title's own door list, so houses that are on no list open too. A house without a real door or without rooms stays as it is. The VISE menu has more, off at first: doors that stay shut until you break them open, places the story keeps closed, weapons indoors, holding stuck doors open and teleports to interiors.",
       "library": "libopen_all_interiors.so",
-      "source": "https://github.com/SilentProvider244/open-all-interiors-pengvin/tree/133d1942756dd2ad660c29848a8e775bed662d50",
+      "source": "https://github.com/SilentProvider244/open-all-interiors-pengvin/tree/05543fc95c7ebcacd231206500f181e9d39bba04",
       "cxx": false,
       "prebuilt": {
         "repo": "SilentProvider244/open-all-interiors-pengvin",
-        "tag": "v1.0.0-pengvin.6",
-        "asset": "OpenAllInteriors-1.0.0-pengvin.6.zip",
-        "sha256": "752173c2a60905b9d3d0efd96c10c2ba8fe7fed010a21c840b7a40ed73e6e4a8",
-        "size": 274993
+        "tag": "v1.0.0-pengvin.7",
+        "asset": "open-all-interiors-1.0.0-pengvin.7.zip",
+        "sha256": "1cc18de302644931062669b005d6b839d4c76851d76a66d49b50729278376b86",
+        "size": 281171
       },
       "requires": [
         "vise"
