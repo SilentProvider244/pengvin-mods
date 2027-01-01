@@ -78,8 +78,8 @@
         "vise"
       ],
       "abi": "1.9",
-      "hotkeys": "P: powers on/off; F6 or RB + D-pad up: menu; Space twice or RB + LB: take off and land",
-      "notes": "Needs VISE 1.2.5 or newer. The first start after installing or updating, the mod sets itself up and asks you to restart the game once. After removing it, also delete mods/.pengvin/data/vise/packages/superman. Please report problems with the port to the port, not to the author of the mod.",
+      "hotkeys": "P: powers on/off; F6 or RB + D-pad up: menu; Space twice or RB + LB: take off and land; 4 or RB + D-pad down: slow motion",
+      "notes": "Needs VISE 1.2.5 or newer. The first start after installing or updating, the mod sets itself up and asks you to restart the game once. After removing it, also delete mods/.pengvin/data/vise/packages/superman. Keys and buttons can be rebound in the mod menu and in PengVIn's settings for the mod. By default they overlap with: F6 (VI-Stance, Mimi's Police Overhaul, Villain-FPV, Game DeVIce, Bus Driver, 4 Players Co-op), P (Ofhorse, Villain-FPV, 4 Players Co-op), RB + D-pad up (Kerosene, ViceUnleashed) and RB + D-pad down for slow motion (Karma Control, GyroAim, Enhanced Gore). Please report problems with the port to the port, not to the author of the mod.",
       "upstream": "https://github.com/iDannyMZ/SuperGTA",
       "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 48 48\"><rect width=\"48\" height=\"48\" fill=\"#12233f\"/><path d=\"M4 38 20 25M8 43 24 30M3 30 15 21\" stroke=\"#f2c230\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M17 31c-1 5-5 9-10 11 2-6 3-11 8-15z\" fill=\"#d6322e\"/><path d=\"M15 29 30 15l4 4-14 15z\" fill=\"#3f7fe0\"/><circle cx=\"35\" cy=\"14.5\" r=\"4.2\" fill=\"#f0c7a0\"/><path d=\"M31 21l10-1\" stroke=\"#3f7fe0\" stroke-width=\"3.6\" stroke-linecap=\"round\"/><circle cx=\"42.5\" cy=\"19.8\" r=\"2.3\" fill=\"#f0c7a0\"/></svg>"
     },
@@ -169,20 +169,20 @@
       "id": "cage-nights",
       "added": "2026-12-25T21:18:21Z",
       "name": "Cage Nights",
-      "version": "1.6.0",
+      "version": "1.6.1",
       "author": "SilentProvider244",
-      "updated": "2027-01-01T08:30:51Z",
+      "updated": "2027-01-01T20:47:46Z",
       "category": "Gameplay",
       "summary": "Illegal cage fights after dark: six cages, 22 voiced fighters, bets, survival and a belt.",
       "description": "Six cages are marked on the map, and fights run from 22:00 to 6:00. Talk to Crane, walk in through the gate and box three rounds with the title's own fists, with a referee, knockdowns and the count. Somebody stands in the door of each of five rungs, and at the top waits a belt. Take on a full card, three others at once in the cage, Survival or Survival Hardcore, or bet on two strangers. Weapons are put away at the cage, and the police stay out of it, most nights.",
       "library": "libcage_nights.so",
-      "source": "https://github.com/SilentProvider244/cage-nights/tree/bad3d4c2012c74442a6e7064bafce9a9d65e237f",
+      "source": "https://github.com/SilentProvider244/cage-nights/tree/8245d3cffde24585a79d06503d926d692fec787f",
       "prebuilt": {
         "repo": "SilentProvider244/cage-nights",
-        "tag": "v1.6.0",
-        "asset": "CageNights-1.6.0.zip",
-        "sha256": "24b14d1674cd7d6260116718e342020a5f7aac03232a8a7525e57382ed3060f9",
-        "size": 32699002
+        "tag": "v1.6.1",
+        "asset": "CageNights-1.6.1.zip",
+        "sha256": "9bffa62e5ff3222e4a83db02e8d64bb9edcc3bf9adfba266e714ac6bcc8e0ef1",
+        "size": 33895415
       },
       "requires": [
         "vise"
