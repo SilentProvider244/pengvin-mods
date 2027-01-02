@@ -11,7 +11,7 @@
       "updated": "2027-01-01T08:53:11Z",
       "category": "Gameplay",
       "summary": "Port of ApolloVulpez' VIronMan: the Mark 85 suit with flight, repulsors, laser, rockets and helmet display.",
-      "description": "VIronMan 0.3.1 by ApolloVulpez, ported to PengVIn. The suit forms out of the arc reactor, flies up to supersonic speed and has repulsors, a chest repulsor, darts, rockets and a cutting laser, with a working helmet display. Original mod: https://github.com/ApolloVulpez/VIronMan. The police react to the suit by default; a switch in the mod's settings turns that off. English and German.",
+      "description": "VIronMan 0.3.2 by ApolloVulpez, ported to PengVIn. The suit forms out of the arc reactor, flies up to supersonic speed and has repulsors, a chest repulsor, darts, rockets and a cutting laser, with a working helmet display. Original mod: https://github.com/ApolloVulpez/VIronMan. The police react to the suit by default; a switch in the mod's settings turns that off. English and German, the helmet display can be translated.",
       "library": "libvironman.so",
       "prebuilt": {
         "repo": "SilentProvider244/iron-man-pengvin",
@@ -169,20 +169,20 @@
       "id": "cage-nights",
       "added": "2026-12-25T21:18:21Z",
       "name": "Cage Nights",
-      "version": "1.6.1",
+      "version": "1.6.2",
       "author": "SilentProvider244",
-      "updated": "2027-01-01T20:47:46Z",
+      "updated": "2027-01-02T02:42:31Z",
       "category": "Gameplay",
       "summary": "Illegal cage fights after dark: six cages, 22 voiced fighters, bets, survival and a belt.",
       "description": "Six cages are marked on the map, and fights run from 22:00 to 6:00. Talk to Crane, walk in through the gate and box three rounds with the title's own fists, with a referee, knockdowns and the count. Somebody stands in the door of each of five rungs, and at the top waits a belt. Take on a full card, three others at once in the cage, Survival or Survival Hardcore, or bet on two strangers. Weapons are put away at the cage, and the police stay out of it, most nights.",
       "library": "libcage_nights.so",
-      "source": "https://github.com/SilentProvider244/cage-nights/tree/8245d3cffde24585a79d06503d926d692fec787f",
+      "source": "https://github.com/SilentProvider244/cage-nights/tree/6e14b59837017766738e1a6b3f3e36a2c10a41dc",
       "prebuilt": {
         "repo": "SilentProvider244/cage-nights",
-        "tag": "v1.6.1",
-        "asset": "CageNights-1.6.1.zip",
-        "sha256": "9bffa62e5ff3222e4a83db02e8d64bb9edcc3bf9adfba266e714ac6bcc8e0ef1",
-        "size": 33895415
+        "tag": "v1.6.2",
+        "asset": "CageNights-1.6.2.zip",
+        "sha256": "8db114ff216a6238f43de87e199d639d3b29b3653fba6c4c600810f90a7510dd",
+        "size": 33984412
       },
       "requires": [
         "vise"
