@@ -6,19 +6,19 @@
       "id": "vironman",
       "added": "2026-12-30T00:48:02Z",
       "name": "Iron Man v2 (VIronMan port)",
-      "version": "2.1.0-pengvin.2",
+      "version": "2.2.0-pengvin.1",
       "author": "ApolloVulpez; PengVIn port by SilentProvider244",
-      "updated": "2027-01-01T08:53:11Z",
+      "updated": "2027-01-02T04:48:57Z",
       "category": "Gameplay",
       "summary": "Port of ApolloVulpez' VIronMan: the Mark 85 suit with flight, repulsors, laser, rockets and helmet display.",
       "description": "VIronMan 0.3.2 by ApolloVulpez, ported to PengVIn. The suit forms out of the arc reactor, flies up to supersonic speed and has repulsors, a chest repulsor, darts, rockets and a cutting laser, with a working helmet display. Original mod: https://github.com/ApolloVulpez/VIronMan. The police react to the suit by default; a switch in the mod's settings turns that off. English and German, the helmet display can be translated.",
       "library": "libvironman.so",
       "prebuilt": {
         "repo": "SilentProvider244/iron-man-pengvin",
-        "tag": "v2.1.0-pengvin.2",
-        "asset": "iron-man-2.1.0-pengvin.2.zip",
-        "sha256": "fd61be381360b25b5b7c126b4fbf03c1614f6a19d14fad59474457fdd65465ac",
-        "size": 22140116
+        "tag": "v2.2.0-pengvin.1",
+        "asset": "iron-man-2.2.0-pengvin.1.zip",
+        "sha256": "0b4ef42ced276f2bfa4aaeb43f8a2234bc19bb7abe9af8760e27edfac017a5ec",
+        "size": 22397019
       },
       "requires": [
         "vise"
