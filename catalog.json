@@ -359,21 +359,21 @@
       "id": "parkour",
       "added": "2027-01-01T20:00:00Z",
       "name": "Parkour (port)",
-      "version": "1.2.1-pengvin.2",
+      "version": "1.2.1-pengvin.3",
       "author": "seenoo; PengVIn port by SilentProvider244",
-      "updated": "2027-01-02T03:06:24Z",
+      "updated": "2027-01-02T06:33:20Z",
       "category": "Gameplay",
       "summary": "Flip off roofs, step off walls, climb high ones, jump far and roll when you land.",
       "description": "Parkour for Jason and Lucia with the title's own animations: front and back flips, flips from roof to roof and over cars, wall steps and wall kicks, climbing up to about 4.5 m, long jumps and a roll when you land. Falls from about 7 m cost health. Every move has its own switch. It pauses in missions, vehicles, water, fist fights and while the powers of SuperGTA, Iron Man v2 or Quicksilver are on. In English and German.",
       "library": "libparkour.so",
-      "source": "https://github.com/SilentProvider244/parkour-pengvin/tree/beaee053cb8561c480c1670aa4a06ecf49029539",
+      "source": "https://github.com/SilentProvider244/parkour-pengvin/tree/be7e4bc3837fdfa980bddc0f755e0861585dcd03",
       "cxx": false,
       "prebuilt": {
         "repo": "SilentProvider244/parkour-pengvin",
-        "tag": "v1.2.1-pengvin.2",
-        "asset": "parkour-1.2.1-pengvin.2.zip",
-        "sha256": "1e667f14dc4c811bf8eeebe334dda8eef2b9d7fb4198baacc7cd6711b607b3ab",
-        "size": 266184
+        "tag": "v1.2.1-pengvin.3",
+        "asset": "parkour-1.2.1-pengvin.3.zip",
+        "sha256": "8881536bd9cc26b165cbec714021364e3782740b728d11d6a076dba563aca9a3",
+        "size": 266952
       },
       "requires": [
         "vise"
