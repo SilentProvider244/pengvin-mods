@@ -412,6 +412,35 @@
       "notes": "Port of Patchbay 0.73.5; source at github.com/SilentProvider244/patchbay-pengvin. Needs VISE 1.1.0 or newer. Written for title build 1.0.2.1, single player. Hacking can bring stars; a switch in the mod's settings turns that off. The recorded radio voices and the author's separate drone models are not included. Report problems with the port to its own repository, not to abyssalcurse.",
       "upstream": "https://github.com/abyssalcurse/patchbay",
       "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><rect width=\"128\" height=\"128\" rx=\"28\" fill=\"#06140b\"/><path d=\"M14 30h100M14 46h100M14 62h100M14 78h100M14 94h100\" stroke=\"#0f2a18\" stroke-width=\"3\"/><path d=\"M28 40l26 24-26 24\" fill=\"none\" stroke=\"#3ad664\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M64 90h34\" stroke=\"#3ad664\" stroke-width=\"11\" stroke-linecap=\"round\"/><path d=\"M76 24h28v28\" fill=\"none\" stroke=\"#a0dcb0\" stroke-width=\"5\" stroke-linecap=\"round\" opacity=\".8\"/></svg>"
+    },
+    {
+      "id": "real-jewelry-stores",
+      "added": "2027-01-02T08:00:00Z",
+      "name": "Real Jewelry Stores (port)",
+      "version": "1.0.0-pengvin.1",
+      "author": "Jonas (jnsdias); PengVIn port by SilentProvider244",
+      "updated": "2027-01-02T04:31:12Z",
+      "category": "Gameplay",
+      "summary": "Jewelry stores and pawn shops that really sell: look at a display case, see the jewels on Jason or Lucia, buy and wear them.",
+      "description": "21 jewelry stores and 13 pawn shops sell necklaces, watches, bracelets, rings, earrings and piercings. Look at a display case or talk to the clerk, see each piece on your character and up close, and pay from your wallet or with BuckMe. 202 pieces of the game's own, nearly all at the game's prices. What you buy goes into the wardrobe at home and into your save. Nothing is offered while you hold a weapon, rob the store or are wanted. In English, German and Portuguese.",
+      "library": "libreal_jewelry_stores.so",
+      "source": "https://github.com/SilentProvider244/real-jewelry-stores-pengvin/tree/74c0798d947f1854149c1558e662961ee051e996",
+      "cxx": false,
+      "prebuilt": {
+        "repo": "SilentProvider244/real-jewelry-stores-pengvin",
+        "tag": "v1.0.0-pengvin.1",
+        "asset": "real-jewelry-stores-1.0.0-pengvin.1.zip",
+        "sha256": "cbb054a06340ab27fd2a66d37068ab68d47ce1d2aa2920ca04d10a79863c8981",
+        "size": 271903
+      },
+      "requires": [
+        "vise"
+      ],
+      "license": "GPL-3.0-or-later AND MIT",
+      "hotkeys": "Y at a display case: open; hold LT, then Y at the clerk: open; in the screen X or Space: buy, A or Enter: buy and wear, LB/RB or Q/E: another kind, B or Esc: leave",
+      "notes": "Port of Real Jewelry Stores 1.0.0; source at github.com/SilentProvider244/real-jewelry-stores-pengvin. Needs VISE. Written for title build 1.0.2.1, single player. Save your game first. The rings of pedestrians are off by default: take them off and save before you remove the mod. Report problems with the port to its own repository, not to Jonas.",
+      "upstream": "https://github.com/jnsdias/real-jewelry-stores",
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><rect width=\"128\" height=\"128\" rx=\"28\" fill=\"#2a1540\"/><path d=\"M0 96h128v4a28 28 0 0 1-28 28H28A28 28 0 0 1 0 100z\" fill=\"#1a0c2a\"/><path d=\"M0 96h128\" stroke=\"#e0b23c\" stroke-width=\"4\"/><g stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\"><path d=\"M40 24h48l18 22-42 42-42-42z\" fill=\"#7fe0f2\"/><path d=\"M40 24l10 22 14-22 14 22 10-22\" fill=\"#c9f5fb\"/><path d=\"M22 46h84M50 46l14 42 14-42\" fill=\"none\"/></g><path d=\"M100 14l3 8 8 3-8 3-3 8-3-8-8-3 8-3z\" fill=\"#ffe08a\"/></svg>"
     }
   ]
 }
