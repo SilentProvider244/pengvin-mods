@@ -388,28 +388,28 @@
       "id": "patchbay",
       "added": "2027-01-02T03:08:43Z",
       "name": "Patchbay (port)",
-      "version": "0.73.5-pengvin.1",
+      "version": "0.73.5-pengvin.2",
       "author": "abyssalcurse; PengVIn port by SilentProvider244",
-      "updated": "2027-01-02T03:08:49Z",
+      "updated": "2027-01-02T06:34:13Z",
       "category": "Gameplay",
       "summary": "Hack the city: cars, people, cameras, shop alarms, safes and cash machines, with a flying and a climbing drone.",
       "description": "A hacking mod for story mode. Point your phone at a car, a passer-by, a camera, an alarm box, a safe or a cash machine and take it over: stall traffic, drive by remote, siphon bank accounts, look through cameras, switch a shop's alarm off from the street. Five lock minigames, a live radar app on the phone, the Kite, a drone that flies and jams phones, and the Spider, which climbs walls and opens doors. It rests in missions and leaves banks to Bank Heist. In English and German.",
       "library": "libpatchbay.so",
-      "source": "https://github.com/SilentProvider244/patchbay-pengvin/tree/105b548288bad9bd182e49c3049c8644e5e13504",
+      "source": "https://github.com/SilentProvider244/patchbay-pengvin/tree/827b87193ff49dc20e76bd5faf46d7c91eb97782",
       "cxx": false,
       "prebuilt": {
         "repo": "SilentProvider244/patchbay-pengvin",
-        "tag": "v0.73.5-pengvin.1",
-        "asset": "patchbay-0.73.5-pengvin.1.zip",
-        "sha256": "4e2afa68d335b7d7229f4f331fda47fa7bcf14a53e0fd8ece47aa556fec114f5",
-        "size": 622378
+        "tag": "v0.73.5-pengvin.2",
+        "asset": "patchbay-0.73.5-pengvin.2.zip",
+        "sha256": "f8fedddb337af240a468761347df6cf9e9b98dd211a32d66d1d5fbca6c8cd7b3",
+        "size": 624209
       },
       "requires": [
         "vise"
       ],
       "license": "GPL-3.0-or-later AND MIT",
-      "hotkeys": "Hold Z or LB + D-Pad Left: scanner; arrows or D-Pad, Enter or A: pick and run a hack; X: next target; F12 or Y in the scanner: Kite; F9 or R3 in the scanner: Spider; B or LB + D-Pad Right with the phone out: app (all can be changed in the app)",
-      "notes": "Port of Patchbay 0.73.5; source at github.com/SilentProvider244/patchbay-pengvin. Needs VISE 1.1.0 or newer. Written for title build 1.0.2.1, single player. Hacking can bring stars; a switch in the mod's settings turns that off. The recorded radio voices and the author's separate drone models are not included. Report problems with the port to its own repository, not to abyssalcurse.",
+      "hotkeys": "Hold Z or LB + D-Pad Left: scanner; arrows or D-Pad, Enter or A: pick and run a hack; X: next target; F12 or Y in the scanner: Kite; F9 or R3 in the scanner: Spider; B or LB + D-Pad Right with the phone out: app (can be changed in the app; LB + D-Pad Left always opens the scanner)",
+      "notes": "Port of Patchbay 0.73.5; source at github.com/SilentProvider244/patchbay-pengvin. Needs VISE 1.1.0 or newer. Written for title build 1.0.2.1, single player. Hacking can bring stars; a switch in the mod's settings turns that off. The recorded radio voices and the author's separate drone models are not included. Report problems with the port to its own repository, not to abyssalcurse. F9, F12 and LB + D-Pad Right are also used by other mods, such as Friendzone and Webshooters; change them in the app if you have one of those.",
       "upstream": "https://github.com/abyssalcurse/patchbay",
       "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><rect width=\"128\" height=\"128\" rx=\"28\" fill=\"#06140b\"/><path d=\"M14 30h100M14 46h100M14 62h100M14 78h100M14 94h100\" stroke=\"#0f2a18\" stroke-width=\"3\"/><path d=\"M28 40l26 24-26 24\" fill=\"none\" stroke=\"#3ad664\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M64 90h34\" stroke=\"#3ad664\" stroke-width=\"11\" stroke-linecap=\"round\"/><path d=\"M76 24h28v28\" fill=\"none\" stroke=\"#a0dcb0\" stroke-width=\"5\" stroke-linecap=\"round\" opacity=\".8\"/></svg>"
     },
