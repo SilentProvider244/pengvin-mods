@@ -383,6 +383,35 @@
       "notes": "Port of Parkour 1.2.1; source at github.com/SilentProvider244/parkour-pengvin. Needs VISE 1.0.0 or newer. Written for title build 1.0.2.1, single player. Flips need empty hands. CarryAll also uses Ctrl+Shift+J. Report problems with the port to its own repository, not to seenoo.",
       "upstream": "https://github.com/seenoo010/gta6-parkour",
       "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><rect width=\"128\" height=\"128\" rx=\"28\" fill=\"#1d2b53\"/><path d=\"M0 92h46v36H28A28 28 0 0 1 0 100zM84 78h44v22a28 28 0 0 1-28 28H84z\" fill=\"#0e1631\"/><path d=\"M0 92h46M84 78h44\" stroke=\"#ffb454\" stroke-width=\"5\"/><path d=\"M30 84C34 34 84 22 102 66\" fill=\"none\" stroke=\"#ff6b8b\" stroke-width=\"5\" stroke-dasharray=\"3 9\" stroke-linecap=\"round\"/><g stroke=\"#fff\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"><path d=\"M58 48l14-9\"/><path d=\"M72 39l11 9-10 8M72 39l14-4 7 9M60 47l3 13 10 2\"/></g><circle cx=\"50\" cy=\"52\" r=\"8\" fill=\"#fff\"/></svg>"
+    },
+    {
+      "id": "patchbay",
+      "added": "2027-01-02T03:08:43Z",
+      "name": "Patchbay (port)",
+      "version": "0.73.5-pengvin.1",
+      "author": "abyssalcurse; PengVIn port by SilentProvider244",
+      "updated": "2027-01-02T03:08:49Z",
+      "category": "Gameplay",
+      "summary": "Hack the city: cars, people, cameras, shop alarms, safes and cash machines, with a flying and a climbing drone.",
+      "description": "A hacking mod for story mode. Point your phone at a car, a passer-by, a camera, an alarm box, a safe or a cash machine and take it over: stall traffic, drive by remote, siphon bank accounts, look through cameras, switch a shop's alarm off from the street. Five lock minigames, a live radar app on the phone, the Kite, a drone that flies and jams phones, and the Spider, which climbs walls and opens doors. It rests in missions and leaves banks to Bank Heist. In English and German.",
+      "library": "libpatchbay.so",
+      "source": "https://github.com/SilentProvider244/patchbay-pengvin/tree/105b548288bad9bd182e49c3049c8644e5e13504",
+      "cxx": false,
+      "prebuilt": {
+        "repo": "SilentProvider244/patchbay-pengvin",
+        "tag": "v0.73.5-pengvin.1",
+        "asset": "patchbay-0.73.5-pengvin.1.zip",
+        "sha256": "4e2afa68d335b7d7229f4f331fda47fa7bcf14a53e0fd8ece47aa556fec114f5",
+        "size": 622378
+      },
+      "requires": [
+        "vise"
+      ],
+      "license": "GPL-3.0-or-later AND MIT",
+      "hotkeys": "Hold Z or LB + D-Pad Left: scanner; arrows or D-Pad, Enter or A: pick and run a hack; X: next target; F12 or Y in the scanner: Kite; F9 or R3 in the scanner: Spider; B or LB + D-Pad Right with the phone out: app (all can be changed in the app)",
+      "notes": "Port of Patchbay 0.73.5; source at github.com/SilentProvider244/patchbay-pengvin. Needs VISE 1.1.0 or newer. Written for title build 1.0.2.1, single player. Hacking can bring stars; a switch in the mod's settings turns that off. The recorded radio voices and the author's separate drone models are not included. Report problems with the port to its own repository, not to abyssalcurse.",
+      "upstream": "https://github.com/abyssalcurse/patchbay",
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\"><rect width=\"128\" height=\"128\" rx=\"28\" fill=\"#06140b\"/><path d=\"M14 30h100M14 46h100M14 62h100M14 78h100M14 94h100\" stroke=\"#0f2a18\" stroke-width=\"3\"/><path d=\"M28 40l26 24-26 24\" fill=\"none\" stroke=\"#3ad664\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M64 90h34\" stroke=\"#3ad664\" stroke-width=\"11\" stroke-linecap=\"round\"/><path d=\"M76 24h28v28\" fill=\"none\" stroke=\"#a0dcb0\" stroke-width=\"5\" stroke-linecap=\"round\" opacity=\".8\"/></svg>"
     }
   ]
 }
