@@ -112,26 +112,26 @@
       "id": "home-invasions",
       "added": "2026-12-31T21:24:03Z",
       "name": "Home Invasions (port)",
-      "version": "0.6.0-pengvin.12",
+      "version": "0.6.0-pengvin.13",
       "author": "CrumbleCode; PengVIn port by SilentProvider244",
-      "updated": "2027-01-02T04:16:09Z",
+      "updated": "2027-01-02T04:21:11Z",
       "category": "Gameplay",
       "summary": "Break in, grab the loot, crack the safe and vanish before the police arrive.",
       "description": "Turns the homes of VI Interiors into scores. Kick the door in or use the snap gun, take cash and jewels off tables and beds, open the safe with force or with the code, and beat the alarm. The people inside hide, run, call the police or fight back, a few are armed, and some homes have a guard dog. No stars until somebody calls. Optional break-in jobs: somebody wants a certain thing out of a certain home and pays at another door. Messages in English and German.",
       "library": "libhome_invasions.so",
       "prebuilt": {
         "repo": "SilentProvider244/home-invasions-pengvin",
-        "tag": "v0.6.0-pengvin.12",
-        "asset": "home-invasions-0.6.0-pengvin.12.zip",
-        "sha256": "84da4deb59e4b167c753ba26ab380ce1fe97d94835e1ebd152916b34b6080bba",
-        "size": 830043
+        "tag": "v0.6.0-pengvin.13",
+        "asset": "home-invasions-0.6.0-pengvin.13.zip",
+        "sha256": "3db408e4d05d5ff141a4b6a33671f4ce87fd2b0a9d744ba7d1464e823230f0fe",
+        "size": 2695411
       },
       "requires": [
         "vi-interiors"
       ],
       "abi": "1.8",
       "hotkeys": "",
-      "notes": "Port of Home Invasions 0.6.0; source at github.com/SilentProvider244/home-invasions-pengvin. Only for title build 1.0.2.1, single player. Needs VI Interiors: after installing it, start once and load a save so that it makes its buildings (about 560 MB), then close and start again. VISE is optional: with it the break-in jobs come from a contact in the phone, without it they are told on the screen. Break-in jobs are off at first: switch them on in Pause > Settings > PengVIn > Mods > Home Invasions, \"Break-in jobs\". The way to a job, the villas on the map and a small light on loot have settings there too. Uses the title's own buttons, no extra hotkeys; at the keypad of a safe, aim or Backspace leaves it. As in the original, it takes the doors of VI Interiors off the map; a setting keeps them there. The amount of loot (normal as in the original, more, or a lot), police, residents, dogs, safes, alarms and the alarm's volume can be changed in the mod settings.",
+      "notes": "Port of Home Invasions 0.6.0; source at github.com/SilentProvider244/home-invasions-pengvin. Only for title build 1.0.2.1, single player. Needs VI Interiors: after installing it, start once and load a save so that it makes its buildings (about 560 MB), then close and start again. VISE is optional: with it the break-in jobs come from a contact in the phone, without it they are told on the screen. Break-in jobs are off at first: switch them on in Pause > Settings > PengVIn > Mods > Home Invasions, \"Break-in jobs\". Meeting Marlow in person, his voice, the way to a job, the villas on the map and a small light on loot have settings there too. Uses the title's own buttons, no extra hotkeys; at the keypad of a safe, aim or Backspace leaves it. As in the original, it takes the doors of VI Interiors off the map; a setting keeps them there. The amount of loot (normal as in the original, more, or a lot), police, residents, dogs, safes, alarms and the alarm's volume can be changed in the mod settings.",
       "upstream": "https://github.com/CrumbleCode/home-invasions",
       "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 48 48\">\n  <rect width=\"48\" height=\"48\" fill=\"#101a33\"/>\n  <circle cx=\"38\" cy=\"10\" r=\"4.5\" fill=\"#f4e6b0\"/>\n  <path d=\"M6 25 24 11l18 14v15H6z\" fill=\"#2b3a63\"/>\n  <path d=\"M19 40V25h10v15z\" fill=\"#0b1020\"/>\n  <path d=\"M29 40V25l7 4v13z\" fill=\"#d9483b\"/>\n  <circle cx=\"33.6\" cy=\"34\" r=\"1.2\" fill=\"#fff\"/>\n</svg>"
     }
